@@ -1,0 +1,45 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    display: flex;            /* Dos columnas principales */
+    gap: 20px;                /* Espacio entre cajainput y caja-resultado */
+}
+
+/* Caja del input */
+#cajainput {
+    flex: 1;                  /* Columna izquierda */
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Caja de resultados */
+#caja-resultado {
+    flex: 1;                  /* Columna derecha */
+    display: flex;
+    flex-direction: column;   /* Info arriba + imagen debajo */
+    gap: 15px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 300px;
+}
+
+/* Texto de información */
+#cajainfo {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Imagen debajo */
+#cajaimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cajaimg img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
